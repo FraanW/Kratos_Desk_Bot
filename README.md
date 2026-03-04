@@ -9,12 +9,9 @@ Kratos Desk is a powerful, character-driven neural voice journal agent designed 
 - **Memory Retention**: Uses a RAG (Retrieval-Augmented Generation) pipeline with SQLite and FAISS to remember past conversations.
 - **Real-time Interruption**: Instant cutoff when "Stop" or "Wait" is detected.
 
+https://github.com/user-attachments/assets/7c3427d9-3368-4130-9b52-be9aae544455
+
 ---
-
-## Demo:
-
-https://github.com/user-attachments/assets/00df2764-c581-4db1-8ab7-5d78f934cefc
-
 
 
 ## 💻 System Requirements
@@ -79,5 +76,6 @@ Start the application:
 
 ---
 *Death can have me, when it earns me.     - Kratos*
+
 
 
