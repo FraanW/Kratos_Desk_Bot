@@ -2,6 +2,9 @@
 
 Kratos Desk is a powerful, character-driven neural voice journal agent designed for mental resilience and personal growth. It features high-fidelity voice cloning (XTTS v2), real-time STT (Whisper), and a "Wise Mentor" personality powered by Llama 3.1.
 
+<img width="2752" height="1536" alt="Gemini_Generated_Image_4x4xyj4x4xyj4x4x" src="https://github.com/user-attachments/assets/fcbda66c-213b-4ed7-a677-917d20d57a1b" />
+
+
 ## 🚀 Key Features
 - **Neural Voice Engine**: High-fidelity speaker-cloned voice using Coqui XTTS v2 by any provided >6s voice sample.
 - **Wake-Word Activation**: Passive listening mode activated by "Kratos".
@@ -9,7 +12,8 @@ Kratos Desk is a powerful, character-driven neural voice journal agent designed 
 - **Memory Retention**: Uses a RAG (Retrieval-Augmented Generation) pipeline with SQLite and FAISS to remember past conversations.
 - **Real-time Interruption**: Instant cutoff when "Stop" or "Wait" is detected.
 
-https://github.com/user-attachments/assets/7c3427d9-3368-4130-9b52-be9aae544455
+https://github.com/user-attachments/assets/092ab3d8-68f5-4f45-844f-7a67b51adaed
+
 
 ---
 
@@ -76,6 +80,7 @@ Start the application:
 
 ---
 *Death can have me, when it earns me.     - Kratos*
+
 
 
 
