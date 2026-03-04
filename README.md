@@ -11,6 +11,12 @@ Kratos Desk is a powerful, character-driven neural voice journal agent designed 
 
 ---
 
+## Demo:
+
+https://github.com/user-attachments/assets/00df2764-c581-4db1-8ab7-5d78f934cefc
+
+
+
 ## 💻 System Requirements
 
 ### Suggested Hardware
@@ -73,4 +79,5 @@ Start the application:
 
 ---
 *Death can have me, when it earns me.     - Kratos*
+
 
